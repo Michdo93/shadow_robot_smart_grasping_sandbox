@@ -1,0 +1,18 @@
+[submodule "gazebo2rviz"]
+	path = gazebo2rviz
+	url = https://github.com/shadow-robot/gazebo2rviz.git
+[submodule "gazebo_ros_pkgs"]
+	path = gazebo_ros_pkgs
+	url = https://github.com/ros-simulation/gazebo_ros_pkgs.git
+[submodule "pysdf"]
+	path = pysdf
+	url = https://github.com/shadow-robot/pysdf.git
+[submodule "ros_controllers"]
+	path = ros_controllers
+	url = https://github.com/shadow-robot/ros_controllers.git
+[submodule "smart_grasping_sandbox"]
+	path = smart_grasping_sandbox
+	url = https://github.com/shadow-robot/smart_grasping_sandbox
+[submodule "universal_robot"]
+	path = universal_robot
+	url = https://github.com/shadow-robot/universal_robot.git
