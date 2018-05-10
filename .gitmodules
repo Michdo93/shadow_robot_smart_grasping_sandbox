@@ -10,3 +10,6 @@
 [submodule "universal_robot"]
 	path = universal_robot
 	url = https://github.com/ros-industrial/universal_robot.git
+[submodule "ros_controllers"]
+	path = ros_controllers
+	url = https://github.com/ros-controls/ros_controllers.git
