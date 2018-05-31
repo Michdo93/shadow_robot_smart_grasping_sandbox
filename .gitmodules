@@ -4,9 +4,6 @@
 [submodule "pysdf"]
 	path = pysdf
 	url = https://github.com/shadow-robot/pysdf.git
-[submodule "smart_grasping_sandbox"]
-	path = smart_grasping_sandbox
-	url = https://github.com/shadow-robot/smart_grasping_sandbox
 [submodule "universal_robot"]
 	path = universal_robot
 	url = https://github.com/ros-industrial/universal_robot.git
