@@ -1,6 +1,3 @@
-[submodule "gazebo2rviz"]
-	path = gazebo2rviz
-	url = https://github.com/shadow-robot/gazebo2rviz.git
 [submodule "pysdf"]
 	path = pysdf
 	url = https://github.com/shadow-robot/pysdf.git
