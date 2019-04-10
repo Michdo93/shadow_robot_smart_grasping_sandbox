@@ -12,6 +12,6 @@
       <arg name="verbose" value="$(arg verbose)"/>
 
       <arg name="physics" value="ode"/>
-      <env name="GAZEBO_MODEL_PATH" value="~/.gazebo/models:/workspace/src:/workspace/src/universal_robot:${GAZEBO_MODEL_PATH}"/>
+      <env name="GAZEBO_MODEL_PATH" value="~/.gazebo/models:${GAZEBO_MODEL_PATH}"/>
     </include>
 </launch>
