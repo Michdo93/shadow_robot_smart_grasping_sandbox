@@ -1,0 +1,27 @@
+<launch>
+  <arg name="gzweb" default="false"/>
+
+
+
+  <param name="robot_description" command="$(find xacro)/xacro '$(find shadow_hand_gazebo)/model_hand.urdf'" />
+
+
+  <group unless="$(arg gzweb)">
+    <node name="spawn_gazebo_model" pkg="gazebo_ros" type="spawn_model"
+      args="-urdf -param robot_description -model smart_grasping_sandbox" respawn="false" output="screen" />
+  </group>
+
+  <group if="$(arg gzweb)">
+    <node name="urdf_spawner" pkg="gazebo_ros" type="spawn_model"
+      args="-urdf -model smart_grasping_sandbox -file /tmp/smart_grasping_sandbox.gazebo.urdf -package_to_model" respawn="false" output="screen" >
+      <param name="dummy_to_generate_gazebo_urdf_file"
+        command="rosrun xacro xacro.py -o /tmp/smart_grasping_sandbox.gazebo.urdf '$(find shadow_hand_gazebo)/model_hand.urdf'" />
+      <param name="dummy_to_convert_package_to_model"
+        command="sed -i s@package://@model://@g /tmp/smart_grasping_sandbox.gazebo.urdf" />
+    </node>
+  </group>
+
+  <node name="world_to_arm_base" pkg="tf" type="static_transform_publisher" args="0 -1 1 0 0 0 world base_link 100" />
+
+</launch>
+
