@@ -390,7 +390,7 @@ class SmartGrasper(object):
 
         self.arm_commander.set_start_state_to_current_state()
         (plan, fraction) = self.arm_commander.compute_cartesian_path(waypoints, 0.01, 0.0)
-        print fraction
+        print(fraction)
         if not self.arm_commander.execute(plan):
             return False
 
@@ -410,7 +410,7 @@ class SmartGrasper(object):
 
         self.arm_commander.set_start_state_to_current_state()
         (plan, fraction) = self.arm_commander.compute_cartesian_path(waypoints, 0.01, 0.0)
-        print fraction
+        print(fraction)
         if not self.arm_commander.execute(plan):
             return False
 

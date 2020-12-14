@@ -1,7 +1,7 @@
 <launch>
     <arg name="gui" default="true"/>
     <arg name="gzweb" default="false"/>
-    <arg name="verbose" default="false"/>
+    <arg name="verbose" default="true"/>
 
     <!-- We resume the logic in empty_world.launch, changing only the name of the world to be launched -->
     <include file="$(find fh_desc)/launch/launch_simulation.launch">
