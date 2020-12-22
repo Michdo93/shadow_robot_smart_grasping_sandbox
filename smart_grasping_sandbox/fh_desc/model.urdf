@@ -31,9 +31,6 @@
       <geometry>
         <mesh filename="package://ur_description/meshes/ur10/collision/base.stl"/>
       </geometry>
-      <material name="LightGrey">
-        <color rgba="0.7 0.7 0.7 1.0"/>
-      </material>
     </visual>
     <collision>
       <geometry>
@@ -59,9 +56,6 @@
       <geometry>
         <mesh filename="package://ur_description/meshes/ur10/collision/shoulder.stl"/>
       </geometry>
-      <material name="LightGrey">
-        <color rgba="0.7 0.7 0.7 1.0"/>
-      </material>
     </visual>
     <collision>
       <geometry>
