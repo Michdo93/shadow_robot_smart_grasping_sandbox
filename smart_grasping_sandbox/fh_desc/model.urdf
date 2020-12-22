@@ -29,7 +29,7 @@
   <link name="base_link">
     <visual>
       <geometry>
-        <mesh filename="package://ur_description/meshes/ur10/visual/base.dae"/>
+        <mesh filename="package://ur_description/meshes/ur10/collision/base.stl"/>
       </geometry>
       <material name="LightGrey">
         <color rgba="0.7 0.7 0.7 1.0"/>
@@ -57,7 +57,7 @@
   <link name="shoulder_link">
     <visual>
       <geometry>
-        <mesh filename="package://ur_description/meshes/ur10/visual/shoulder.dae"/>
+        <mesh filename="package://ur_description/meshes/ur10/collision/shoulder.stl"/>
       </geometry>
       <material name="LightGrey">
         <color rgba="0.7 0.7 0.7 1.0"/>
@@ -85,7 +85,7 @@
   <link name="upper_arm_link">
     <visual>
       <geometry>
-        <mesh filename="package://ur_description/meshes/ur10/visual/upperarm.dae"/>
+        <mesh filename="package://ur_description/meshes/ur10/collision/upperarm.stl"/>
       </geometry>
       <material name="LightGrey">
         <color rgba="0.7 0.7 0.7 1.0"/>
@@ -113,7 +113,7 @@
   <link name="forearm_link">
     <visual>
       <geometry>
-        <mesh filename="package://ur_description/meshes/ur10/visual/forearm.dae"/>
+        <mesh filename="package://ur_description/meshes/ur10/collision/forearm.stl"/>
       </geometry>
       <material name="LightGrey">
         <color rgba="0.7 0.7 0.7 1.0"/>
@@ -141,7 +141,7 @@
   <link name="wrist_1_link">
     <visual>
       <geometry>
-        <mesh filename="package://ur_description/meshes/ur10/visual/wrist1.dae"/>
+        <mesh filename="package://ur_description/meshes/ur10/collision/wrist1.stl"/>
       </geometry>
       <material name="LightGrey">
         <color rgba="0.7 0.7 0.7 1.0"/>
@@ -169,7 +169,7 @@
   <link name="wrist_2_link">
     <visual>
       <geometry>
-        <mesh filename="package://ur_description/meshes/ur10/visual/wrist2.dae"/>
+        <mesh filename="package://ur_description/meshes/ur10/collision/wrist2.stl"/>
       </geometry>
       <material name="LightGrey">
         <color rgba="0.7 0.7 0.7 1.0"/>
@@ -197,7 +197,7 @@
   <link name="wrist_3_link">
     <visual>
       <geometry>
-        <mesh filename="package://ur_description/meshes/ur10/visual/wrist3.dae"/>
+        <mesh filename="package://ur_description/meshes/ur10/collision/wrist3.stl"/>
       </geometry>
       <material name="LightGrey">
         <color rgba="0.7 0.7 0.7 1.0"/>
@@ -340,7 +340,7 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/v2/palm_link_simple.dae"/>
+        <mesh filename="package://fh_desc/meshes/v2/palm_link_simple.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
@@ -349,7 +349,7 @@
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/v2/palm_link_simple.dae"/>
+        <mesh filename="package://fh_desc/meshes/v2/palm_link_simple.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
@@ -412,17 +412,12 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/v2/finger_palm_link.dae"/>
+        <mesh filename="package://fh_desc/meshes/v2/finger_palm_link.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
       </material>
     </visual>
-    <!-- Collision mesh no needed as it is part of palm_link_simple.dae collision mesh -->
-    <!--xacro:mesh_collision file_name="v2/finger_palm_link.dae">
-        <origin xyz="0 0 0" rpy="0 0 0" />
-        <xacro:light_grey/>
-      </xacro:mesh_collision-->
   </link>
   <link name="H1_F1_base_link">
     <inertial>
@@ -433,7 +428,7 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/v2/finger_base_link_simple.dae"/>
+        <mesh filename="package://fh_desc/meshes/v2/finger_base_link_simple.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
@@ -442,7 +437,7 @@
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/v2/finger_base_link_simple.dae"/>
+        <mesh filename="package://fh_desc/meshes/v2/finger_base_link_simple.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
@@ -458,7 +453,7 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/v2/finger_prox_link_simple.dae"/>
+        <mesh filename="package://fh_desc/meshes/v2/finger_prox_link_simple.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
@@ -467,7 +462,7 @@
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/v2/finger_prox_link_simple.dae"/>
+        <mesh filename="package://fh_desc/meshes/v2/finger_prox_link_simple.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
@@ -483,7 +478,7 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/v2/finger_dist_link_simple.dae"/>
+        <mesh filename="package://fh_desc/meshes/v2/finger_dist_link_simple.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
@@ -492,7 +487,7 @@
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/v2/finger_dist_link_simple.dae"/>
+        <mesh filename="package://fh_desc/meshes/v2/finger_dist_link_simple.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
@@ -565,7 +560,7 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/omd-d18-tip.dae"/>
+        <mesh filename="package://fh_desc/meshes/omd-d18-tip.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
@@ -574,7 +569,7 @@
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/omd-d18-tip.dae"/>
+        <mesh filename="package://fh_desc/meshes/omd-d18-tip.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
@@ -600,17 +595,12 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/v2/finger_palm_link.dae"/>
+        <mesh filename="package://fh_desc/meshes/v2/finger_palm_link.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
       </material>
     </visual>
-    <!-- Collision mesh no needed as it is part of palm_link_simple.dae collision mesh -->
-    <!--xacro:mesh_collision file_name="v2/finger_palm_link.dae">
-        <origin xyz="0 0 0" rpy="0 0 0" />
-        <xacro:light_grey/>
-      </xacro:mesh_collision-->
   </link>
   <link name="H1_F2_base_link">
     <inertial>
@@ -621,7 +611,7 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/v2/finger_base_link_simple.dae"/>
+        <mesh filename="package://fh_desc/meshes/v2/finger_base_link_simple.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
@@ -630,7 +620,7 @@
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/v2/finger_base_link_simple.dae"/>
+        <mesh filename="package://fh_desc/meshes/v2/finger_base_link_simple.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
@@ -646,7 +636,7 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/v2/finger_prox_link_simple.dae"/>
+        <mesh filename="package://fh_desc/meshes/v2/finger_prox_link_simple.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
@@ -655,7 +645,7 @@
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/v2/finger_prox_link_simple.dae"/>
+        <mesh filename="package://fh_desc/meshes/v2/finger_prox_link_simple.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
@@ -671,7 +661,7 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/v2/finger_dist_link_simple.dae"/>
+        <mesh filename="package://fh_desc/meshes/v2/finger_dist_link_simple.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
@@ -680,7 +670,7 @@
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/v2/finger_dist_link_simple.dae"/>
+        <mesh filename="package://fh_desc/meshes/v2/finger_dist_link_simple.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
@@ -753,7 +743,7 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/omd-d18-tip.dae"/>
+        <mesh filename="package://fh_desc/meshes/omd-d18-tip.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
@@ -762,7 +752,7 @@
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/omd-d18-tip.dae"/>
+        <mesh filename="package://fh_desc/meshes/omd-d18-tip.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
@@ -788,17 +778,12 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/v2/finger_palm_link.dae"/>
+        <mesh filename="package://fh_desc/meshes/v2/finger_palm_link.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
       </material>
     </visual>
-    <!-- Collision mesh no needed as it is part of palm_link_simple.dae collision mesh -->
-    <!--xacro:mesh_collision file_name="v2/finger_palm_link.dae">
-        <origin xyz="0 0 0" rpy="0 0 0" />
-        <xacro:light_grey/>
-      </xacro:mesh_collision-->
   </link>
   <link name="H1_F3_base_link">
     <inertial>
@@ -809,7 +794,7 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/v2/finger_base_link_simple.dae"/>
+        <mesh filename="package://fh_desc/meshes/v2/finger_base_link_simple.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
@@ -818,7 +803,7 @@
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/v2/finger_base_link_simple.dae"/>
+        <mesh filename="package://fh_desc/meshes/v2/finger_base_link_simple.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
@@ -834,7 +819,7 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/v2/finger_prox_link_simple.dae"/>
+        <mesh filename="package://fh_desc/meshes/v2/finger_prox_link_simple.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
@@ -843,7 +828,7 @@
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/v2/finger_prox_link_simple.dae"/>
+        <mesh filename="package://fh_desc/meshes/v2/finger_prox_link_simple.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
@@ -859,7 +844,7 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/v2/finger_dist_link_simple.dae"/>
+        <mesh filename="package://fh_desc/meshes/v2/finger_dist_link_simple.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
@@ -868,7 +853,7 @@
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/v2/finger_dist_link_simple.dae"/>
+        <mesh filename="package://fh_desc/meshes/v2/finger_dist_link_simple.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
@@ -941,7 +926,7 @@
     <visual>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/omd-d18-tip.dae"/>
+        <mesh filename="package://fh_desc/meshes/omd-d18-tip.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
@@ -950,7 +935,7 @@
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://fh_desc/meshes/omd-d18-tip.dae"/>
+        <mesh filename="package://fh_desc/meshes/omd-d18-tip.stl"/>
       </geometry>
       <material name="light_grey">
         <color rgba="0.75 0.75 0.75 1.0"/>
