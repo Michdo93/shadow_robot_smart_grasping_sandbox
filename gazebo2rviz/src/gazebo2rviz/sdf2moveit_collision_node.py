@@ -46,8 +46,11 @@ class Sdf2moveit(object):
         mesh = Mesh()
         for face in scene.meshes[0].faces:
             triangle = MeshTriangle()
-            if len(face.indices) == 3:
-                triangle.vertex_indices = [face.indices[0], face.indices[1], face.indices[2]]
+            print(face)
+            # if len(face.indices) == 3:
+            #     triangle.vertex_indices = [face.indices[0], face.indices[1], face.indices[2]]
+            if face.size == 3:
+                triangle.vertex_indices = [face[0], face[1], face[2]]
             mesh.triangles.append(triangle)
         for vertex in scene.meshes[0].vertices:
             point = Point()
@@ -185,7 +188,7 @@ class Sdf2moveit(object):
                 return None
             planning_scene_msg = PlanningScene()
             planning_scene_msg.is_diff = True
-            for (collision_object_root, collision_object) in self.collision_objects.iteritems():
+            for (collision_object_root, collision_object) in self.collision_objects.items():
                 if collision_object_root in self.ignored_submodels:
                     pass
                 else:
@@ -221,7 +224,7 @@ class Sdf2moveit(object):
  
         planning_scene_msg = PlanningScene()
         planning_scene_msg.is_diff = True
-        for (collision_object_root, collision_object) in self.collision_objects_updated.iteritems():
+        for (collision_object_root, collision_object) in self.collision_objects_updated.items():
             if collision_object_root in current_scene_objects:
                 # Object is present in the planning scene
                 if collision_object_root in self.ignored_submodels:
