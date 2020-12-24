@@ -224,8 +224,6 @@ class SmartGrasper(object):
         """
         self.hand_commander.set_named_target("open")
         plan = self.hand_commander.plan()
-        print(plan)
-        print(type(plan))
         if not self.hand_commander.execute(plan[1], wait=True):
             return False
 
@@ -269,7 +267,9 @@ class SmartGrasper(object):
                     acm.entry_values[row].enabled += [False]
 
                 new_row = deepcopy(acm.entry_values[0])
-                acm.entry_values += {new_row}
+                # Changed due to noetic changes
+                # acm.entry_values += {new_row}
+                acm.entry_values.append(new_row)
 
         for index_entry_values, entry_values in enumerate(acm.entry_values):
             if "H1_F" in acm.entry_names[index_entry_values]:
