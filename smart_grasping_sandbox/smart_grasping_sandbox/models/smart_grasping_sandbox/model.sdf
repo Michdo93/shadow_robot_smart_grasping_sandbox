@@ -29,7 +29,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://ur_description/meshes/ur10/collision/base.stl</uri>
+            <uri>package://ur_description/meshes/ur10/collision/base.stl</uri>
           </mesh>
         </geometry>
       </collision>
@@ -38,7 +38,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://ur_description/meshes/ur10/collision/base.stl</uri>
+            <uri>package://ur_description/meshes/ur10/collision/base.stl</uri>
           </mesh>
         </geometry>
       </visual>
@@ -82,7 +82,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://ur_description/meshes/ur10/collision/shoulder.stl</uri>
+            <uri>package://ur_description/meshes/ur10/collision/shoulder.stl</uri>
           </mesh>
         </geometry>
       </collision>
@@ -91,7 +91,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://ur_description/meshes/ur10/collision/shoulder.stl</uri>
+            <uri>package://ur_description/meshes/ur10/collision/shoulder.stl</uri>
           </mesh>
         </geometry>
       </visual>
@@ -135,7 +135,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://ur_description/meshes/ur10/collision/upperarm.stl</uri>
+            <uri>package://ur_description/meshes/ur10/collision/upperarm.stl</uri>
           </mesh>
         </geometry>
       </collision>
@@ -144,7 +144,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://ur_description/meshes/ur10/collision/upperarm.stl</uri>
+            <uri>package://ur_description/meshes/ur10/collision/upperarm.stl</uri>
           </mesh>
         </geometry>
       </visual>
@@ -188,7 +188,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://ur_description/meshes/ur10/collision/forearm.stl</uri>
+            <uri>package://ur_description/meshes/ur10/collision/forearm.stl</uri>
           </mesh>
         </geometry>
       </collision>
@@ -197,7 +197,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://ur_description/meshes/ur10/collision/forearm.stl</uri>
+            <uri>package://ur_description/meshes/ur10/collision/forearm.stl</uri>
           </mesh>
         </geometry>
       </visual>
@@ -241,7 +241,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://ur_description/meshes/ur10/collision/wrist1.stl</uri>
+            <uri>package://ur_description/meshes/ur10/collision/wrist1.stl</uri>
           </mesh>
         </geometry>
       </collision>
@@ -250,7 +250,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://ur_description/meshes/ur10/collision/wrist1.stl</uri>
+            <uri>package://ur_description/meshes/ur10/collision/wrist1.stl</uri>
           </mesh>
         </geometry>
       </visual>
@@ -294,7 +294,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://ur_description/meshes/ur10/collision/wrist2.stl</uri>
+            <uri>package://ur_description/meshes/ur10/collision/wrist2.stl</uri>
           </mesh>
         </geometry>
       </collision>
@@ -303,7 +303,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://ur_description/meshes/ur10/collision/wrist2.stl</uri>
+            <uri>package://ur_description/meshes/ur10/collision/wrist2.stl</uri>
           </mesh>
         </geometry>
       </visual>
@@ -347,7 +347,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://ur_description/meshes/ur10/collision/wrist3.stl</uri>
+            <uri>package://ur_description/meshes/ur10/collision/wrist3.stl</uri>
           </mesh>
         </geometry>
       </collision>
@@ -364,7 +364,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/v2/palm_link_simple.stl</uri>
+            <uri>package://fh_desc/meshes/v2/palm_link_simple.stl</uri>
           </mesh>
         </geometry>
         <surface>
@@ -390,7 +390,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://ur_description/meshes/ur10/collision/wrist3.stl</uri>
+            <uri>package://ur_description/meshes/ur10/collision/wrist3.stl</uri>
           </mesh>
         </geometry>
       </visual>
@@ -399,7 +399,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/v2/palm_link_simple.stl</uri>
+            <uri>package://fh_desc/meshes/v2/palm_link_simple.stl</uri>
           </mesh>
         </geometry>
         <material>
@@ -414,7 +414,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/v2/finger_palm_link.stl</uri>
+            <uri>package://fh_desc/meshes/v2/finger_palm_link.stl</uri>
           </mesh>
         </geometry>
         <material>
@@ -429,7 +429,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/v2/finger_palm_link.stl</uri>
+            <uri>package://fh_desc/meshes/v2/finger_palm_link.stl</uri>
           </mesh>
         </geometry>
         <material>
@@ -444,7 +444,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/v2/finger_palm_link.stl</uri>
+            <uri>package://fh_desc/meshes/v2/finger_palm_link.stl</uri>
           </mesh>
         </geometry>
         <material>
@@ -509,7 +509,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/v2/finger_base_link_simple.stl</uri>
+            <uri>package://fh_desc/meshes/v2/finger_base_link_simple.stl</uri>
           </mesh>
         </geometry>
         <surface>
@@ -535,7 +535,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/v2/finger_base_link_simple.stl</uri>
+            <uri>package://fh_desc/meshes/v2/finger_base_link_simple.stl</uri>
           </mesh>
         </geometry>
         <material>
@@ -597,7 +597,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/v2/finger_prox_link_simple.stl</uri>
+            <uri>package://fh_desc/meshes/v2/finger_prox_link_simple.stl</uri>
           </mesh>
         </geometry>
         <surface>
@@ -623,7 +623,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/v2/finger_prox_link_simple.stl</uri>
+            <uri>package://fh_desc/meshes/v2/finger_prox_link_simple.stl</uri>
           </mesh>
         </geometry>
         <material>
@@ -685,7 +685,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/v2/finger_dist_link_simple.stl</uri>
+            <uri>package://fh_desc/meshes/v2/finger_dist_link_simple.stl</uri>
           </mesh>
         </geometry>
         <surface>
@@ -711,7 +711,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/omd-d18-tip.stl</uri>
+            <uri>package://fh_desc/meshes/omd-d18-tip.stl</uri>
           </mesh>
         </geometry>
         <surface>
@@ -737,7 +737,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/v2/finger_dist_link_simple.stl</uri>
+            <uri>package://fh_desc/meshes/v2/finger_dist_link_simple.stl</uri>
           </mesh>
         </geometry>
         <material>
@@ -752,7 +752,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/omd-d18-tip.stl</uri>
+            <uri>package://fh_desc/meshes/omd-d18-tip.stl</uri>
           </mesh>
         </geometry>
         <material>
@@ -815,7 +815,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/v2/finger_base_link_simple.stl</uri>
+            <uri>package://fh_desc/meshes/v2/finger_base_link_simple.stl</uri>
           </mesh>
         </geometry>
         <surface>
@@ -841,7 +841,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/v2/finger_base_link_simple.stl</uri>
+            <uri>package://fh_desc/meshes/v2/finger_base_link_simple.stl</uri>
           </mesh>
         </geometry>
         <material>
@@ -903,7 +903,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/v2/finger_prox_link_simple.stl</uri>
+            <uri>package://fh_desc/meshes/v2/finger_prox_link_simple.stl</uri>
           </mesh>
         </geometry>
         <surface>
@@ -929,7 +929,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/v2/finger_prox_link_simple.stl</uri>
+            <uri>package://fh_desc/meshes/v2/finger_prox_link_simple.stl</uri>
           </mesh>
         </geometry>
         <material>
@@ -991,7 +991,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/v2/finger_dist_link_simple.stl</uri>
+            <uri>package://fh_desc/meshes/v2/finger_dist_link_simple.stl</uri>
           </mesh>
         </geometry>
         <surface>
@@ -1017,7 +1017,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/omd-d18-tip.stl</uri>
+            <uri>package://fh_desc/meshes/omd-d18-tip.stl</uri>
           </mesh>
         </geometry>
         <surface>
@@ -1043,7 +1043,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/v2/finger_dist_link_simple.stl</uri>
+            <uri>package://fh_desc/meshes/v2/finger_dist_link_simple.stl</uri>
           </mesh>
         </geometry>
         <material>
@@ -1058,7 +1058,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/omd-d18-tip.stl</uri>
+            <uri>package://fh_desc/meshes/omd-d18-tip.stl</uri>
           </mesh>
         </geometry>
         <material>
@@ -1121,7 +1121,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/v2/finger_base_link_simple.stl</uri>
+            <uri>package://fh_desc/meshes/v2/finger_base_link_simple.stl</uri>
           </mesh>
         </geometry>
         <surface>
@@ -1147,7 +1147,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/v2/finger_base_link_simple.stl</uri>
+            <uri>package://fh_desc/meshes/v2/finger_base_link_simple.stl</uri>
           </mesh>
         </geometry>
         <material>
@@ -1209,7 +1209,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/v2/finger_prox_link_simple.stl</uri>
+            <uri>package://fh_desc/meshes/v2/finger_prox_link_simple.stl</uri>
           </mesh>
         </geometry>
         <surface>
@@ -1235,7 +1235,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/v2/finger_prox_link_simple.stl</uri>
+            <uri>package://fh_desc/meshes/v2/finger_prox_link_simple.stl</uri>
           </mesh>
         </geometry>
         <material>
@@ -1297,7 +1297,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/v2/finger_dist_link_simple.stl</uri>
+            <uri>package://fh_desc/meshes/v2/finger_dist_link_simple.stl</uri>
           </mesh>
         </geometry>
         <surface>
@@ -1323,7 +1323,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/omd-d18-tip.stl</uri>
+            <uri>package://fh_desc/meshes/omd-d18-tip.stl</uri>
           </mesh>
         </geometry>
         <surface>
@@ -1349,7 +1349,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/v2/finger_dist_link_simple.stl</uri>
+            <uri>package://fh_desc/meshes/v2/finger_dist_link_simple.stl</uri>
           </mesh>
         </geometry>
         <material>
@@ -1364,7 +1364,7 @@
         <geometry>
           <mesh>
             <scale>1 1 1</scale>
-            <uri>model://fh_desc/meshes/omd-d18-tip.stl</uri>
+            <uri>package://fh_desc/meshes/omd-d18-tip.stl</uri>
           </mesh>
         </geometry>
         <material>

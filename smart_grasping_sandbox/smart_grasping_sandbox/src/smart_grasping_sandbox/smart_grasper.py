@@ -135,7 +135,7 @@ class SmartGrasper(object):
         self.arm_commander.set_start_state_to_current_state()
         self.arm_commander.set_pose_targets([target])
         plan = self.arm_commander.plan()
-        if not self.arm_commander.execute(plan):
+        if not self.arm_commander.execute(plan[1]):
             return False
         return True
         
@@ -155,7 +155,7 @@ class SmartGrasper(object):
         self.arm_commander.set_start_state_to_current_state()
         self.arm_commander.set_pose_targets([final_pose])
         plan = self.arm_commander.plan()
-        if not  self.arm_commander.execute(plan):
+        if not  self.arm_commander.execute(plan[1]):
             return False
         return True
 
@@ -224,7 +224,9 @@ class SmartGrasper(object):
         """
         self.hand_commander.set_named_target("open")
         plan = self.hand_commander.plan()
-        if not self.hand_commander.execute(plan, wait=True):
+        print(plan)
+        print(type(plan))
+        if not self.hand_commander.execute(plan[1], wait=True):
             return False
 
         return True
@@ -237,7 +239,7 @@ class SmartGrasper(object):
         """
         self.hand_commander.set_named_target("close")
         plan = self.hand_commander.plan()
-        if not self.hand_commander.execute(plan, wait=True):
+        if not self.hand_commander.execute(plan[1], wait=True):
             return False
 
         return True
@@ -372,13 +374,13 @@ class SmartGrasper(object):
     def __pre_grasp(self, arm_target):
         self.hand_commander.set_named_target("open")
         plan = self.hand_commander.plan()
-        self.hand_commander.execute(plan, wait=True)
+        self.hand_commander.execute(plan[1], wait=True)
 
         for _ in range(10):
             self.arm_commander.set_start_state_to_current_state()
             self.arm_commander.set_pose_targets([arm_target])
             plan = self.arm_commander.plan()
-            if self.arm_commander.execute(plan):
+            if self.arm_commander.execute(plan[1]):
                 return True
 
     def __grasp(self, arm_target):
@@ -391,12 +393,12 @@ class SmartGrasper(object):
         self.arm_commander.set_start_state_to_current_state()
         (plan, fraction) = self.arm_commander.compute_cartesian_path(waypoints, 0.01, 0.0)
         print(fraction)
-        if not self.arm_commander.execute(plan):
+        if not self.arm_commander.execute(plan[1]):
             return False
 
         self.hand_commander.set_named_target("close")
         plan = self.hand_commander.plan()
-        if not self.hand_commander.execute(plan, wait=True):
+        if not self.hand_commander.execute(plan[1], wait=True):
             return False
 
         self.hand_commander.attach_object("cricket_ball__link")
@@ -411,7 +413,7 @@ class SmartGrasper(object):
         self.arm_commander.set_start_state_to_current_state()
         (plan, fraction) = self.arm_commander.compute_cartesian_path(waypoints, 0.01, 0.0)
         print(fraction)
-        if not self.arm_commander.execute(plan):
+        if not self.arm_commander.execute(plan[1]):
             return False
 
     def __start_ctrl(self):
