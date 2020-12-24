@@ -93,6 +93,7 @@ class Sdf2moveit(object):
 
             if linkpart.geometry_type == 'mesh':
                 scale = tuple(float(val) for val in linkpart.geometry_data['scale'].split())
+                mesh_path = None
                 for models_path in pysdf.models_paths:
                     resource = linkpart.geometry_data['uri'].replace('model://', models_path)
                     if os.path.isfile(resource):
