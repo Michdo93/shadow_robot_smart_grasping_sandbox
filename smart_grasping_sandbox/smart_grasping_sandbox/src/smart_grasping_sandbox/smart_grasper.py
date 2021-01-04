@@ -65,19 +65,19 @@ class SmartGrasper(object):
         self.__pub_planning_scene = rospy.Publisher('/planning_scene', PlanningScene, queue_size=10, latch=True)
 
         print("#####################################################################")
-        self.arm_commander = MoveGroupCommander("arm", wait_for_servers=20.0)
-        self.hand_commander = MoveGroupCommander("hand", wait_for_servers=20.0)
+        self.arm_commander = MoveGroupCommander("arm", wait_for_servers=30.0)
+        self.hand_commander = MoveGroupCommander("hand", wait_for_servers=30.0)
         
         self.__hand_traj_client = SimpleActionClient("/hand_controller/follow_joint_trajectory", 
                                                      FollowJointTrajectoryAction)
         self.__arm_traj_client = SimpleActionClient("/arm_controller/follow_joint_trajectory", 
                                                     FollowJointTrajectoryAction)
                                               
-        if self.__hand_traj_client.wait_for_server(timeout=rospy.Duration(20.0)) is False:
+        if self.__hand_traj_client.wait_for_server(timeout=rospy.Duration(30.0)) is False:
             rospy.logfatal("Failed to connect to /hand_controller/follow_joint_trajectory in 4sec.")
             raise Exception("Failed to connect to /hand_controller/follow_joint_trajectory in 4sec.")
                                               
-        if self.__arm_traj_client.wait_for_server(timeout=rospy.Duration(20.0)) is False:
+        if self.__arm_traj_client.wait_for_server(timeout=rospy.Duration(30.0)) is False:
             rospy.logfatal("Failed to connect to /arm_controller/follow_joint_trajectory in 4sec.")
             raise Exception("Failed to connect to /arm_controller/follow_joint_trajectory in 4sec.")
 
