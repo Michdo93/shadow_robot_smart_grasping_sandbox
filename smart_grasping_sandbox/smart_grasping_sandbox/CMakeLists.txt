@@ -6,7 +6,7 @@ project(smart_grasping_sandbox)
 ## is used, also find other catkin packages
 find_package(catkin REQUIRED COMPONENTS
   rospy
-  fh_desc
+  fh_description
   smart_grasp_moveit_config
 )
 
@@ -102,7 +102,7 @@ catkin_python_setup()
 catkin_package(
 #  INCLUDE_DIRS include
 #  LIBRARIES smart_grasping_sandbox
-#  CATKIN_DEPENDS fh_desc smart_grasp_moveit_config
+#  CATKIN_DEPENDS fh_description smart_grasp_moveit_config
 #  DEPENDS system_lib
 )
 

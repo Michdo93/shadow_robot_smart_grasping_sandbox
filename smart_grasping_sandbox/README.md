@@ -9,7 +9,7 @@ This is a public simulation sandbox for [Shadow's Smart Grasping System](https:/
 
 This stack contains:
 * **doc**: some additional documentation
-* **fh_description**: the urdf description of the robot
+* **fh_descriptionription**: the urdf description of the robot
 * **smart_grasp_moveit_config**: a MoveIt! config for the motion planning
 * **smart_grasping_sandbox**: the main point of entrance, includes the launch file and the main python files.
 

@@ -1,6 +1,6 @@
 moveit_setup_assistant_config:
   URDF:
-    package: fh_desc
+    package: fh_description
     relative_path: smart_grasping_sandbox.urdf
   SRDF:
     relative_path: config/ur10.srdf
